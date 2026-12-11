@@ -160,7 +160,7 @@ section[id], footer[id] { scroll-margin-top: calc(var(--hero-top) + 8px); }
   position: absolute;
   inset: clamp(72px, 12svh, 144px) 0 auto;
   color: var(--ink);
-  font: 400 17.3cqw/.86 var(--display);
+  font: 400 14.2cqw/.86 var(--display);
   letter-spacing: -.073em;
   text-align: center;
   text-indent: -.073em;
@@ -470,7 +470,7 @@ section[id], footer[id] { scroll-margin-top: calc(var(--hero-top) + 8px); }
   .hero-heading {
     inset-block-start: 22%;
     inset-inline: 0 33%;
-    font-size: min(13.6cqw, 24svh);
+    font-size: min(9.6cqw, 20svh);
     text-align: start;
   }
   .hero-character { inset-inline: 0 2%; justify-items: end; translate: none; }

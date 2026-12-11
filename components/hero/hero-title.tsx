@@ -1,6 +1,6 @@
 import type { CSSProperties } from "react";
 
-const lines = ["ABDULLAH", "AL SIAM"];
+const lines = ["HE4RT8REAK"];
 // Alternate the drop direction so the name lands like a scattered stack.
 const starts = [-0.32, 0.21, -0.17, 0.31, -0.23, 0.18, -0.27, 0.24];
 
@@ -24,7 +24,7 @@ export function HeroTitle() {
             </span>
           ))}
         </span>
-        <span className="sr-only">Abdullah Al Siam</span>
+        <span className="sr-only">he4rt8reak, Abdullah Al Siam</span>
       </h1>
     </div>
   );

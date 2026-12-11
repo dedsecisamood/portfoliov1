@@ -14,7 +14,7 @@ export function HeroSection() {
         <HeroTitle />
         <HeroCharacter />
         <div className="hero-end">
-          <p><Icon name="code" /> Founder. Builder. Operator.</p>
+          <p><Icon name="code" /> Founder. Builder. Lifter. Footballer. Son. Brother. Humble.</p>
         </div>
       </section>
     </div>
