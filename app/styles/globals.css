@@ -157,10 +157,12 @@ section[id], footer[id] { scroll-margin-top: calc(var(--hero-top) + 8px); }
   inset: 0;
 }
 .hero-heading {
+  --name-gap: .66em;
+  --name-shift: 0em;
   position: absolute;
   inset: clamp(72px, 12svh, 144px) 0 auto;
   color: var(--ink);
-  font: 400 28.2cqw/.88 var(--display);
+  font: 400 23.6cqw/.88 var(--display);
   letter-spacing: -.073em;
   text-align: center;
   text-indent: -.073em;
@@ -172,13 +174,16 @@ section[id], footer[id] { scroll-margin-top: calc(var(--hero-top) + 8px); }
 }
 .hero-line { display: block; white-space: nowrap; }
 .hero-space { display: inline-block; width: .32em; }
+.hero-name { display: inline-block; translate: var(--name-shift) 0; }
+.hero-gap { display: inline-block; width: var(--name-gap); }
 .hero-character {
   position: absolute;
   z-index: -1;
   inset: auto 0 62px;
   display: grid;
   justify-items: center;
-  translate: 5% 0;
+  /* Centre the head in the gap between SI and AM. */
+  translate: calc(-7.2cqw - 8px) 0;
   pointer-events: none;
   user-select: none;
 }
@@ -278,7 +283,7 @@ section[id], footer[id] { scroll-margin-top: calc(var(--hero-top) + 8px); }
 .hero-end {
   grid-row: 2;
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
   align-items: center;
   min-height: 88px;
 }
@@ -441,7 +446,7 @@ section[id], footer[id] { scroll-margin-top: calc(var(--hero-top) + 8px); }
 @media (max-width: 700px) {
   :root { --hero-top: 80px; }
   .hero { min-height: clamp(340px, calc(85svh - var(--hero-top)), 665px); }
-  .hero-heading { inset-block-start: clamp(60px, calc(16svh - 32px), 108px); }
+  .hero-heading { --name-gap: 0em; --name-shift: 0em; inset-block-start: clamp(48px, calc(16svh - 50px), 92px); font-size: 28.2cqw; }
   .hero-character { bottom: 68px; translate: none; }
   .character-frame { height: min(103vw, 450px, 67svh); }
   .hero-end { min-height: 66px; }
@@ -477,6 +482,8 @@ section[id], footer[id] { scroll-margin-top: calc(var(--hero-top) + 8px); }
   .hero-heading {
     inset-block-start: 22%;
     inset-inline: 0 33%;
+    --name-gap: 0em;
+    --name-shift: 0em;
     font-size: min(19.6cqw, 35svh);
     text-align: start;
   }
