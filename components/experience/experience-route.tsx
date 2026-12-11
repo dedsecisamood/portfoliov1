@@ -22,7 +22,7 @@ export function ExperienceRoute() {
   return (
     <section className="experience wrap" id="experience" aria-labelledby="experience-title">
       <header>
-        <p className="section-label" data-text-reveal="copy">What I have built</p>
+        <p className="section-label" data-text-reveal="copy">Track record</p>
         <SectionTitle id="experience-title" lines={[{ text: "Experience", accent: "." }]} />
       </header>
 

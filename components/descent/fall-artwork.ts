@@ -8,7 +8,7 @@ export const canvasPad = 46;
 const release = { name: "release", src: asset("/images/siam-space-release-scream.webp"), head: 0.42, hand: [0.14, 0.40], string: 56, swing: -9 } as const;
 const spaceGlide = { name: "glide", src: asset("/images/siam-space-glide-gasp.webp"), head: 0.30, hand: [0.055, 0.545], string: 66, swing: 15 } as const;
 export const poses = [
-  { name: "seated", src: "", head: 0.475, hand: [0.087, 0.372], string: 46, swing: 0 },
+  { name: "seated", src: "", head: 0.475, hand: [0.088, 0.370], string: 46, swing: 0 },
   release,
   spaceGlide,
   { name: "roll", src: asset("/images/siam-space-roll-scream.webp"), head: 0.64, hand: [0.12, 0.36], string: 73, swing: -14 },

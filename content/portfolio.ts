@@ -28,9 +28,9 @@ export const projects: readonly Project[] = [
   {
     id: "ereport",
     name: "eReport",
-    category: "Health-tech startup",
+    category: "Health-tech, co-founder",
     color: "yellow",
-    description: "Every lab report in one record, explained in plain Bangla. Patients own their history, and a doctor sees all of it with one code.",
+    description: "Every lab report in Bangladesh, in one record the patient owns. Explained in plain Bangla. A doctor sees the full history with one code.",
     image: { src: asset("/images/projects/ereport.webp"), alt: "The eReport prototype homepage with the patient app on a phone", width: 960, height: 600 },
     links: [
       { label: "Live prototype", href: "https://dedsecisamood.github.io/eReport/" },
@@ -40,9 +40,9 @@ export const projects: readonly Project[] = [
   {
     id: "ishan-fitness-house",
     name: "Ishan Fitness House",
-    category: "Client website",
+    category: "Client site, Barishal",
     color: "blue",
-    description: "A cinematic landing page for a premium gym in Barishal. Push open the doors, hear the welcome, and scroll through the owner's competition record.",
+    description: "A landing page that feels like walking into the gym. Push the doors open, hear the welcome, see the owner's medals.",
     image: { src: asset("/images/projects/ishan-fitness-house.webp"), alt: "The Ishan Fitness House landing page with its push-to-enter doors", width: 960, height: 600 },
     links: [
       { label: "Live site", href: "https://dedsecisamood.github.io/ishanfitnesshouse/" },
@@ -54,7 +54,7 @@ export const projects: readonly Project[] = [
     name: "Better 1%",
     category: "Personal app",
     color: "accent",
-    description: "My own training system, built as an app I can install on my phone. A 6-day split, every exercise explained, plus food, habits and progress.",
+    description: "My own training system, built as an app on my phone. Six days a week, every exercise explained, food and habits tracked. One percent better, daily.",
     image: { src: asset("/images/projects/better-1-percent.webp"), alt: "The Better 1% landing page with the training app on a phone", width: 960, height: 600 },
     links: [
       { label: "Live app", href: "https://dedsecisamood.github.io/siams-fitness/" },
@@ -68,14 +68,14 @@ export const experience = [
     period: "Now",
     title: "Co-Founder",
     place: "eReport",
-    detail: "Business, partners and go-to-market",
+    detail: "Leading business, partners and go-to-market",
     skills: ["Strategy", "SaaS model", "Pitching"],
   },
   {
-    period: "Built & sold",
+    period: "Exited",
     title: "Founder",
     place: "Barishal Properties Limited",
-    detail: "Content-first real estate brokerage",
+    detail: "Built a content-first brokerage, then sold it",
     skills: ["Team lead", "CRM", "Sales"],
   },
   {

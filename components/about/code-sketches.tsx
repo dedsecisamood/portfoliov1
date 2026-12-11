@@ -1,14 +1,14 @@
 export function CodeSketches() {
   return (
     <div className="code-sketches" aria-hidden="true">
-      <span className="code-sketch sketch-branch" data-about-cue="co-founded eReport">
+      <span className="code-sketch sketch-branch" data-about-cue="co-founding eReport">
         <svg viewBox="0 0 105 112" fill="none" stroke="currentColor" strokeWidth="2.9" strokeLinecap="round" strokeLinejoin="round">
           <path d="M30 31c2 15 0 38 2 51M31 67c1-13 11-16 28-18 11-1 15-7 15-17" />
           <path d="M39 25c0 6-4 10-10 9-6 0-10-4-9-10 0-5 5-9 10-9 6 0 9 4 9 10ZM83 24c-1 6-5 10-11 9-5-1-8-5-8-10 1-6 5-9 10-9 5 1 9 5 9 10ZM41 89c0 6-4 9-10 9-5 0-9-4-9-9 1-6 5-10 10-10 6 1 9 5 9 10Z" fill="var(--about-accent)" />
           <path d="m51 72 6-4m1 13 8 1M11 39l-5 4m7 3-1 6m79-10 6-4" />
         </svg>
       </span>
-      <span className="code-sketch sketch-chip" data-about-cue="applied AI">
+      <span className="code-sketch sketch-chip" data-about-cue="build with AI">
         <svg viewBox="0 0 100 96" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
           <path d="m30 16 36 2q10 0 10 9l-2 39q-1 8-9 8l-37-3q-8 0-8-9l2-37q0-9 8-9Z" fill="var(--about-accent)" />
           <path d="m34 27 28 2q4 0 4 4l-1 24q0 5-5 5l-27-2q-4 0-4-4l1-25q0-4 4-4Z" fill="#fff5d1" />

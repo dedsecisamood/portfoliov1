@@ -14,8 +14,8 @@ export function ContactFooter() {
       </div>
       <div className="wrap">
         <header>
-          <p className="section-label" data-text-reveal="copy">Get in touch</p>
-          <SectionTitle id="contact-title" lines={[{ text: "Let’s build" }, { text: "something", accent: ".", className: "footer-underline" }]} />
+          <p className="section-label" data-text-reveal="copy">Let’s talk</p>
+          <SectionTitle id="contact-title" lines={[{ text: "Bring me" }, { text: "something hard", accent: ".", className: "footer-underline" }]} />
         </header>
         <div className="fall-landing" aria-hidden="true" hidden>
           <div className="fall-ground" />

@@ -200,8 +200,8 @@ section[id], footer[id] { scroll-margin-top: calc(var(--hero-top) + 8px); }
 .character-yoyo {
   position: absolute;
   /* Anchor the string to the fingertip in the transparent illustration. */
-  left: 8.7%;
-  top: 37.2%;
+  left: 8.8%;
+  top: 37%;
   width: 4.65%;
   height: 36.5%;
   translate: -50% 0;
