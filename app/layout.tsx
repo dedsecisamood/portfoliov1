@@ -7,8 +7,8 @@ import "./styles/experience.css";
 import "./styles/fall.css";
 
 export const metadata: Metadata = {
-  title: "Siam | Founder & Builder from Barishal",
-  description: "I’m Abdullah Al Siam. I build companies from Barishal, Bangladesh. Co-founder of eReport. Built and sold a real estate brokerage. Ran a content studio past 2 million views.",
+  title: "Siam | Founder & Builder",
+  description: "Abdullah Al Siam builds companies. Co-founder of eReport. Built and sold a real estate brokerage. Took a content studio past 2 million views.",
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {

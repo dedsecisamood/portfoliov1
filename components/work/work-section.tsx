@@ -8,7 +8,7 @@ export function WorkSection() {
       <div className="wrap">
         <header className="section-heading">
           <SectionTitle id="work-title" lines={[{ text: "Selected work", accent: "." }]} />
-          <p data-text-reveal="copy">Three builds. All live. Open any card.</p>
+          <p data-text-reveal="copy">Shipped, not pitched. Open any card.</p>
         </header>
         <ProjectPostcards projects={projects} />
       </div>

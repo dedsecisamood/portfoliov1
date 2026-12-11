@@ -1,7 +1,7 @@
 export function CodeSketches() {
   return (
     <div className="code-sketches" aria-hidden="true">
-      <span className="code-sketch sketch-branch" data-about-cue="co-founding eReport">
+      <span className="code-sketch sketch-branch" data-about-cue="building eReport">
         <svg viewBox="0 0 105 112" fill="none" stroke="currentColor" strokeWidth="2.9" strokeLinecap="round" strokeLinejoin="round">
           <path d="M30 31c2 15 0 38 2 51M31 67c1-13 11-16 28-18 11-1 15-7 15-17" />
           <path d="M39 25c0 6-4 10-10 9-6 0-10-4-9-10 0-5 5-9 10-9 6 0 9 4 9 10ZM83 24c-1 6-5 10-11 9-5-1-8-5-8-10 1-6 5-9 10-9 5 1 9 5 9 10ZM41 89c0 6-4 9-10 9-5 0-9-4-9-9 1-6 5-10 10-10 6 1 9 5 9 10Z" fill="var(--about-accent)" />

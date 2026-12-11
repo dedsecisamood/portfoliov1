@@ -1,10 +1,10 @@
 # Abdullah Al Siam
 
-Founder and builder from Barishal, Bangladesh. Co-founder of eReport, founder of Hello Studios, and the person who built and sold Barishal Properties Limited.
+Founder and builder. Co-founder of eReport, founder of Hello Studios, and the person who built and sold Barishal Properties Limited.
 
 This is my portfolio: a one-page site where my character plays with a yo-yo, then falls through the page as you scroll, past my projects, a flight path through my ventures, and a Dino runner in the footer.
 
-Reach me at [siamabdullah.work@gmail.com](mailto:siamabdullah.work@gmail.com), on [LinkedIn](https://www.linkedin.com/in/siamisatwork/) or [GitHub](https://github.com/dedsecisamood).
+Reach me at [siamabdullah.work@gmail.com](mailto:siamabdullah.work@gmail.com), on [LinkedIn](https://www.linkedin.com/in/siamisatwork/), [GitHub](https://github.com/dedsecisamood), [Facebook](https://www.facebook.com/siamisamood/) or [Instagram](https://www.instagram.com/siamisamood/).
 
 Built with Next.js, React, TypeScript, CSS and GSAP. No database, no environment variables.
 

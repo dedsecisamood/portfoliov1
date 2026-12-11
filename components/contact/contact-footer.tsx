@@ -14,7 +14,7 @@ export function ContactFooter() {
       </div>
       <div className="wrap">
         <header>
-          <p className="section-label" data-text-reveal="copy">Let’s talk</p>
+          <p className="section-label" data-text-reveal="copy">Your move</p>
           <SectionTitle id="contact-title" lines={[{ text: "Bring me" }, { text: "something hard", accent: ".", className: "footer-underline" }]} />
         </header>
         <div className="fall-landing" aria-hidden="true" hidden>
@@ -30,6 +30,8 @@ export function ContactFooter() {
           <div className="footer-socials">
             <a href={profile.github} target="_blank" rel="noreferrer">GitHub <Icon name="diagonal" /></a>
             <a href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn <Icon name="diagonal" /></a>
+            <a href={profile.facebook} target="_blank" rel="noreferrer">Facebook <Icon name="diagonal" /></a>
+            <a href={profile.instagram} target="_blank" rel="noreferrer">Instagram <Icon name="diagonal" /></a>
           </div>
           <BackToTop />
           <DinoRunner />
