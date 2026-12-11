@@ -1,6 +1,7 @@
 import { Icon } from "../shared/icon";
 import { HeroCharacter } from "./hero-character";
 import { HeroTitle } from "./hero-title";
+import { RoleTicker } from "./role-ticker";
 
 export function HeroSection() {
   return (
@@ -14,7 +15,7 @@ export function HeroSection() {
         <HeroTitle />
         <HeroCharacter />
         <div className="hero-end">
-          <p><Icon name="code" /> Founder. Builder. Lifter. Footballer. Son. Brother. Humble.</p>
+          <p><Icon name="code" /> <RoleTicker /></p>
         </div>
       </section>
     </div>
