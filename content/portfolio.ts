@@ -65,26 +65,43 @@ export const projects: readonly Project[] = [
   },
 ];
 
-export const experience = [
+export type ExperienceLine = { role?: string; text: string };
+
+export const experience: readonly { period: string; title: string; place: string; detail: readonly ExperienceLine[] }[] = [
   {
-    period: "Now",
+    period: "2025 to now",
     title: "Co-Founder",
-    place: "eReport",
-    detail: "Product, partners and go-to-market",
-    skills: ["Strategy", "SaaS model", "Pitching"],
+    place: "Keepwell (formerly eReport)",
+    detail: [{ text: "Building a patient-first health record app, with AI that explains medical reports in plain language." }],
   },
   {
-    period: "Exited",
-    title: "Founder",
-    place: "Barishal Properties Limited",
-    detail: "Built a content-first brokerage. Then sold it.",
-    skills: ["Team lead", "CRM", "Sales"],
-  },
-  {
-    period: "2M+ views",
+    period: "2024 to 2026",
     title: "Founder & Head of Content",
     place: "Hello Studios",
-    detail: "Organic campaigns for local brands",
-    skills: ["Content", "Ads", "Websites"],
+    detail: [
+      { role: "Founder", text: "Built the agency and served 8 SME clients across food, fashion and grooming." },
+      { role: "Head of Content", text: "Led each client’s content from script to publish, along with their paid ads." },
+    ],
   },
-] as const;
+  {
+    period: "2024 to 2025",
+    title: "Strategist",
+    place: "Barishal Properties Limited",
+    detail: [{ text: "Built a content-first real estate brokerage. 12 deals closed, then sold." }],
+  },
+];
+
+export const recognition = {
+  photo: {
+    src: asset("/images/recognition/golden-future-summit.webp"),
+    full: asset("/images/recognition/golden-future-summit-full.jpg"),
+    alt: "Abdullah Al Siam holding the Golden Future Summit champion trophy and a BDT 50,000 prize cheque",
+    width: 720,
+    height: 960,
+  },
+  items: [
+    { result: "Champion", event: "Golden Future Summit", note: "Business case competition, Sheraton Dhaka. BDT 50,000 prize." },
+    { result: "Finalist", event: "MindSpark 2026", note: "SME financing product for Bank Asia." },
+    { result: "Finalist", event: "SUST CSE Carnival Hackathon 2026", note: "" },
+  ],
+} as const;

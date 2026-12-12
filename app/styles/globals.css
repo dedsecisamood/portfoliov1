@@ -321,7 +321,7 @@ section[id], footer[id] { scroll-margin-top: calc(var(--hero-top) + 8px); }
   text-align: center;
 }
 .about-copy { width: 100%; }
-.about h2, .section-heading h2, .experience h2, .footer h2 {
+.about h2, .section-heading h2, .experience h2, .recognition h2, .footer h2 {
   margin-top: 18px;
   font-size: clamp(58px, 7vw, 108px);
   font-weight: 700;
@@ -451,7 +451,7 @@ section[id], footer[id] { scroll-margin-top: calc(var(--hero-top) + 8px); }
   .character-frame { height: min(103vw, 450px, 67svh); }
   .hero-end { min-height: 66px; }
   .about { min-height: 0; padding-block: 82px 90px; }
-  .about h2, .section-heading h2, .experience h2 { font-size: clamp(42px, 12.5vw, 70px); }
+  .about h2, .section-heading h2, .experience h2, .recognition h2 { font-size: clamp(42px, 12.5vw, 70px); }
   .about-story { margin-top: 27px; }
   .section-heading { grid-template-columns: 1fr; gap: 16px; margin-bottom: 25px; }
   .section-heading > p { max-width: 34ch; }

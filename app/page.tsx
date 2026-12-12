@@ -2,6 +2,7 @@ import { AboutSection } from "../components/about/about-section";
 import { ContactFooter } from "../components/contact/contact-footer";
 import { FallingCharacter } from "../components/descent/falling-character";
 import { ExperienceRoute } from "../components/experience/experience-route";
+import { RecognitionSection } from "../components/recognition/recognition-section";
 import { HeroSection } from "../components/hero/hero-section";
 import { Icon } from "../components/shared/icon";
 import { TextReveals } from "../components/shared/text-reveals";
@@ -35,6 +36,7 @@ export default function Home() {
           <AboutSection />
           <WorkSection />
           <ExperienceRoute />
+          <RecognitionSection />
         </div>
       </main>
 

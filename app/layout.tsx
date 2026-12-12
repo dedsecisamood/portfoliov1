@@ -4,11 +4,12 @@ import "./styles/globals.css";
 import "./styles/projects.css";
 import "./styles/sky.css";
 import "./styles/experience.css";
+import "./styles/recognition.css";
 import "./styles/fall.css";
 
 export const metadata: Metadata = {
   title: "Siam's portfolio",
-  description: "Abdullah Al Siam builds companies. Co-founder of eReport. Built and sold a real estate brokerage. Took a content studio past 2 million views.",
+  description: "Abdullah Al Siam builds companies. Co-founder of Keepwell. Founded a content agency for 8 SME clients. Built and sold a real estate brokerage.",
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {

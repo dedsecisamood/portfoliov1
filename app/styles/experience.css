@@ -117,46 +117,15 @@
 .experience-word { display: inline-block; overflow: clip; padding: .05em .07em .12em 0; margin-right: -.07em; }
 .experience-word > span { display: block; }
 .experience-place { margin-top: 8px; font-size: clamp(17px, 2vw, 22px); font-weight: 700; }
+.experience-detail strong { color: var(--flight-ink); font-weight: 700; }
 .experience-detail {
-  max-width: 40ch;
+  max-width: 44ch;
   margin-top: 8px;
   color: var(--flight-muted);
   font-size: clamp(15px, 1.45vw, 18px);
   line-height: 1.45;
   transform-origin: left center;
 }
-
-.experience-skills {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 14px clamp(20px, 4vw, 46px);
-  min-height: 68px;
-  margin-top: 25px;
-  padding: 0;
-  list-style: none;
-}
-
-.experience-skills li {
-  --rest-tilt: -8deg;
-  --rest-y: -4px;
-}
-
-.experience-skills li:nth-child(2) { --rest-tilt: 6deg; --rest-y: 8px; }
-.experience-skills li:nth-child(3) { --rest-tilt: -4deg; --rest-y: -9px; }
-
-.experience-skill {
-  display: grid;
-  justify-items: center;
-  gap: 5px;
-  color: var(--flight-ink);
-  font-size: 12px;
-  font-weight: 700;
-  white-space: nowrap;
-  transform: translateY(var(--rest-y)) rotate(var(--rest-tilt));
-}
-
-.experience-skills svg { width: clamp(26px, 3.5vw, 43px); height: auto; }
 
 @media (prefers-reduced-motion: no-preference) {
   .experience-map[data-flight-motion] .experience-waypoint {
@@ -190,20 +159,6 @@
     transform: translateY(calc((1 - var(--reveal)) * 9px)) scale(calc(.78 + var(--reveal) * .22 + var(--overshoot) * .07));
   }
 
-  .experience-map[data-flight-motion] .experience-skills li {
-    --pop: clamp(0, calc((var(--arrival, 0) - .33 - var(--skill-index) * .08) * 2.8), 1);
-    --overshoot: max(0, calc(1 - abs(var(--pop) - .77) * 4.5));
-    opacity: clamp(0, calc(var(--pop) * 2), 1);
-    transform: translateY(calc((1 - var(--pop)) * 18px)) rotate(calc((1 - var(--pop)) * -14deg)) scale(calc(.25 + var(--pop) * .75 + var(--overshoot) * .3));
-  }
-
-  [data-flight-arrived] .experience-skill {
-    animation: experience-breathe 3.8s ease-in-out calc(.35s + var(--skill-index) * .21s) 2;
-  }
-
-  @keyframes experience-breathe {
-    50% { transform: translateY(calc(var(--rest-y) - 5px)) rotate(calc(var(--rest-tilt) + 3deg)); }
-  }
 }
 
 @media (max-width: 760px) {
@@ -229,5 +184,4 @@
   .experience-map:not([data-flight-motion]) .experience-plane { left: calc(100% - 16px); }
   .experience-waypoint { width: 10px; height: 10px; }
   .experience-entry h3 { font-size: clamp(20px, 5.5vw, 30px); }
-  .experience-skills { margin-top: 20px; }
 }
